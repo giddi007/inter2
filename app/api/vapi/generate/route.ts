@@ -50,12 +50,3 @@ export async function GET() {
   return Response.json({ success: true, data: "Thank you!" }, { status: 200 });
 }
 
-
-{
-    "type": "mixed",
-    "role": "frontend",
-    "level": "senior",
-    "techstack": "next.js",
-    "amout": "7",
-    "userid": ""
-}

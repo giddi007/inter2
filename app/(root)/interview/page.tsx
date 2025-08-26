@@ -18,6 +18,3 @@ const Page = () => {
 
 export default Page;
 
-GOOGLE_GENERATIVE_AI_KEY="AIzaSyApgwJzMmrSDpxE2Nc3O1Nht4fFtNlhRx4"
-
-NEXT_PUBLIC_VAPI_WEB_TOKEN="61d22e96-6604-4e36-9dac-3a55be0d6595"
